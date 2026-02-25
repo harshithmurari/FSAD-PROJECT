@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-governmentLight text-gray-800 font-sans;
+  }
+}
+
+.glass-panel {
+  @apply bg-white/90 backdrop-blur-md shadow-lg border border-white/20;
+}
